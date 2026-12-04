@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/KamyTV](https://github.com/MarshMeadow/KamyTV)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # KamyTV
 
 Sorry, we are no longer, thanks for the support. Links and apks are not available.. Only private site and discord archive links..
